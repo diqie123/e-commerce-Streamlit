@@ -1,0 +1,109 @@
+
+[     UTC     ] Logs for dashboardpy-q7uk7zgdruzuid6ttnpvuw.streamlit.app/
+────────────────────────────────────────────────────────────────────────────────────────
+[16:02:41] 🖥 Provisioning machine...
+[16:02:41] 🎛 Preparing system...
+[16:02:41] ⛓ Spinning up manager process...
+[16:02:37] 🚀 Starting up repository: 'e-commerce-streamlit', branch: 'main', main module: 'dashboard/dashboard.py'
+[16:02:37] 🐙 Cloning repository...
+[16:02:42] 🐙 Cloning into '/mount/src/e-commerce-streamlit'...
+Updating files:  55% (10/18)Updating files:  61% (11/18)Updating files:  66% (12/18)Updating files:  72% (13/18)Updating files:  77% (14/18)Updating files:  83% (15/18)Updating files:  88% (16/18)Updating files:  94% (17/18)Updating files: 100% (18/18)Updating files: 100% (18/18), done.
+
+[16:02:42] 🐙 Cloned repository!
+[16:02:42] 🐙 Pulling code changes from Github...
+[16:02:44] 📦 Processing dependencies...
+
+──────────────────────────────────────── uv ───────────────────────────────────────────
+
+Using uv pip install.
+Using Python 3.13.12 environment at /home/adminuser/venv
+Resolved [2026-02-18 16:02:46.387941] 53 packages[2026-02-18 16:02:46.388292]  [2026-02-18 16:02:46.388610] in 1.17s[2026-02-18 16:02:46.388952] 
+Prepared 53 packages in 10.61s
+Installed 53 packages in 89ms
+ + altair==4.2.2
+ + attrs==25.4.0
+ + blinker==1.9.0
+ + cachetools==7.0.1
+ + certifi==2026.1.4
+ + charset-normalizer==3.4.4
+ + click[2026-02-18 16:02:57.096769] ==8.3.1
+ + contourpy==1.3.3
+ + cycler==0.12.1
+ + entrypoints==0.4
+ +[2026-02-18 16:02:57.097157]  fonttools==4.61.1
+ + gitdb==4.0.12
+ + gitpython==3.1.46
+ + idna==3.11
+ + importlib-metadata==8.7.1
+ + jinja2==3.1.6
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + kiwisolver==1.4.9
+ + markdown-it-py==4.0.0
+ + markupsafe==3.0.3
+ +[2026-02-18 16:02:57.097485]  matplotlib==3.10.8
+ + mdurl==0.1.2
+ + numpy==2.4.2
+ + packaging==26.0
+ + pandas==3.0.1
+ + pillow==12.1.1
+ + protobuf==3.20.3[2026-02-18 16:02:57.097697] 
+ + pyarrow==23.0.1
+ + pydeck==0.9.1
+ + pygments==2.19.2
+ + pympler==1.1
+ + pyparsing==3.3.2
+ + python-dateutil==2.9.0.post0
+ +[2026-02-18 16:02:57.097973]  referencing==0.37.0
+ + requests==2.32.5
+ + rich==14.3.2
+ + rpds-py==0.30.0
+ + seaborn==0.13.2
+ + semver==3.0.4
+ +[2026-02-18 16:02:57.098167]  setuptools==69.5.1
+ + six==1.17.0
+ + smmap==5.0.2
+ + streamlit==1.19.0
+ + toml==0.10.2
+ + toolz==1.1.0
+ + [2026-02-18 16:02:57.098343] tornado==6.5.4
+ + typing-extensions==4.15.0
+ + tzlocal==5.3.1
+ + urllib3==2.6.3
+ + validators==0.35.0
+ + watchdog==[2026-02-18 16:02:57.098516] 6.0.0
+ + zipp==3.23.0
+Checking if Streamlit is installed
+Traceback (most recent call last):
+  File "/home/adminuser/venv/bin/streamlit", line 5, in <module>
+    from streamlit.web.cli import main
+  File "/home/adminuser/venv/lib/python3.13/site-packages/streamlit/__init__.py", line 55, in <module>
+    from streamlit.delta_generator import DeltaGenerator as _DeltaGenerator
+  File "/home/adminuser/venv/lib/python3.13/site-packages/streamlit/delta_generator.py", line 62, in <module>
+    from streamlit.elements.image import ImageMixin
+  File "/home/adminuser/venv/lib/python3.13/site-packages/streamlit/elements/image.py", line 22, in <module>
+    import imghdr
+ModuleNotFoundError: No module named 'imghdr'
+WARNING: Package(s) not found: streamlit-nightly
+Couldn't find Streamlit version.
+Installing rich for an improved exception logging
+Using uv pip install.
+Using Python 3.13.12 environment at /home/adminuser/venv
+Audited 1 package in 3ms
+
+────────────────────────────────────────────────────────────────────────────────────────
+
+[16:03:02] 🐍 Python dependencies were installed from /mount/src/e-commerce-streamlit/requirements.txt using uv.
+Check if streamlit is installed
+Streamlit is already installed
+[16:03:04] 📦 Processed dependencies!
+Traceback (most recent call last):
+  File "/home/adminuser/venv/bin/streamlit", line 5, in <module>
+    from streamlit.web.cli import main
+  File "/home/adminuser/venv/lib/python3.13/site-packages/streamlit/__init__.py", line 55, in <module>
+    from streamlit.delta_generator import DeltaGenerator as _DeltaGenerator
+  File "/home/adminuser/venv/lib/python3.13/site-packages/streamlit/delta_generator.py", line 62, in <module>
+    from streamlit.elements.image import ImageMixin
+  File "/home/adminuser/venv/lib/python3.13/site-packages/streamlit/elements/image.py", line 22, in <module>
+    import imghdr
+ModuleNotFoundError: No module named 'imghdr'
